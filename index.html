@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JAMS Marine Academy | DG Shipping Approved Merchant Navy Courses</title>
+  <meta name="description" content="Join DG Shipping approved Merchant Navy courses like GP Rating, OCCP, STCW and IMU-CET coaching at JAMS Marine Academy. Training, discipline and guidance for students from Kerala & Tamil Nadu." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- If you want to use Saaspal's original styles:
+       Replace Bootstrap links with the <link> tags from your Saaspal index.html -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #111827;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    .btn-primary {
+      background-color: #2563eb;
+      border-color: #2563eb;
+      font-weight: 600;
+    }
+    .btn-outline-primary {
+      font-weight: 600;
+    }
+    .hero-section {
+      padding: 80px 0 60px;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #f9fafb;
+    }
+    .hero-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #93c5fd;
+      margin-bottom: 0.75rem;
+    }
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .hero-subtitle {
+      font-size: 1rem;
+      color: #e5e7eb;
+      margin-bottom: 1.5rem;
+    }
+    .hero-badges span {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 0.35rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(191, 219, 254, 0.4);
+      color: #dbeafe;
+      margin-right: 0.4rem;
+      margin-bottom: 0.4rem;
+    }
+    .card-form {
+      background-color: #ffffff;
+      border-radius: 0.75rem;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.45);
+      padding: 1.75rem 1.5rem;
+      color: #0f172a;
+    }
+    .card-form h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .section-title {
+      font-weight: 700;
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+    .section-subtitle {
+      color: #6b7280;
+      margin-bottom: 1.5rem;
+    }
+    .section-padding {
+      padding: 70px 0;
+    }
+    .trust-badges .badge-item {
+      padding: 1rem 1.25rem;
+      border-radius: 0.75rem;
+      background-color: #f9fafb;
+      border: 1px solid #e5e7eb;
+      font-weight: 500;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .course-card {
+      height: 100%;
+      border-radius: 0.75rem;
+      border: 1px solid #e5e7eb;
+      padding: 1.5rem 1.5rem 1.25rem;
+      background-color: #ffffff;
+    }
+    .course-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    .course-card p {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+    .course-card ul {
+      padding-left: 1.2rem;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      color: #374151;
+    }
+    .feature-card {
+      border-radius: 0.75rem;
+      border: 1px solid #e5e7eb;
+      padding: 1.25rem 1.25rem 1rem;
+      background-color: #f9fafb;
+      height: 100%;
+    }
+    .feature-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .feature-card p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 0;
+    }
+    .step-card {
+      border-radius: 0.75rem;
+      border: 1px dashed #d1d5db;
+      padding: 1.25rem 1.25rem 1rem;
+      background-color: #f9fafb;
+      height: 100%;
+    }
+    .step-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #6b7280;
+      margin-bottom: 0.25rem;
+      font-weight: 600;
+    }
+    .faq-item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .faq-item p {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 0;
+    }
+    .apply-section {
+      background-color: #0f172a;
+      color: #e5e7eb;
+      padding: 60px 0;
+    }
+    .apply-section h2 {
+      color: #f9fafb;
+    }
+    .apply-section .form-control,
+    .apply-section .form-select,
+    .apply-section textarea {
+      background-color: #020617;
+      border-color: #334155;
+      color: #f9fafb;
+    }
+    .apply-section .form-control::placeholder,
+    .apply-section textarea::placeholder {
+      color: #6b7280;
+    }
+    footer {
+      background-color: #020617;
+      color: #9ca3af;
+      padding: 20px 0;
+      font-size: 0.85rem;
+    }
+    footer a {
+      color: #e5e7eb;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    small.text-muted {
+      font-size: 0.74rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">JAMS Marine Academy</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section" id="top">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <div class="hero-eyebrow">DG Shipping Approved Marine Academy</div>
+          <h1 class="hero-title">
+            Start Your Merchant Navy Career with JAMS Marine Academy
+          </h1>
+          <p class="hero-subtitle">
+            Join DG Shipping approved courses like GP Rating, OCCP, STCW and IMU-CET coaching.
+            Get trained by experienced marine professionals with guidance for placement in leading shipping companies.
+          </p>
+          <div class="d-flex flex-wrap align-items-center mb-3">
+            <a href="#top" class="btn btn-primary me-2 mb-2">Apply for Upcoming Batch</a>
+          </div>
+          <div class="hero-badges">
+            <span>DG Shipping Approved</span>
+            <span>Experienced Marine Faculty</span>
+            <span>Hostel &amp; Food Facilities</span>
+            <span>Students from Kerala &amp; Tamil Nadu</span>
+          </div>
+        </div>
+        <div class="col-lg-5">
+  <div class="card-form">
+    <h3>Enquire Now</h3>
+    <p class="mb-3" style="font-size: 0.9rem;">
+      Fill the form and our admission team will contact you.
+    </p>
+
+    <!-- HubSpot form will appear here -->
+    <div id="hubspot-form"></div>
+
+  </div>
+</div>
+
+<!-- HubSpot Script -->
+<script charset="utf-8" type="text/javascript" src="https://js-na2.hsforms.net/forms/embed/v2.js"></script>
+<script>
+  hbspt.forms.create({
+    portalId: "243128136",
+    formId: "3be635a9-3d25-4279-aa73-5149bfd59d2f",
+    region: "na2",
+    target: "#hubspot-form"
+  });
+</script>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Why Parents Trust JAMS Marine Academy</h2>
+          <p class="section-subtitle">
+            JAMS Marine Academy provides structured training for students from Kerala, Tamil Nadu and other states who
+            want to build a stable career at sea. Our courses are designed as per DG Shipping norms with a focus on
+            discipline, safety and real-world readiness.
+          </p>
+        </div>
+      </div>
+      <div class="row trust-badges g-3">
+        <div class="col-md-4">
+          <div class="badge-item">
+            DG Shipping Approved Courses
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="badge-item">
+            Experienced Navigating &amp; Engineering Faculty
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="badge-item">
+            Guidance for Interviews &amp; Placement
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="section-padding bg-light">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">DG Shipping Approved Courses We Offer</h2>
+          <p class="section-subtitle">
+            Choose the right path to start your Merchant Navy journey.
+          </p>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+          <article class="course-card">
+            <h3>GP Rating Course</h3>
+            <p>
+              Entry-level course for students who want to start their career as deck or engine crew in Merchant Navy.
+            </p>
+            <ul>
+              <li>Eligibility: 10th Pass (as per DG Shipping norms)</li>
+              <li>Focus: Deck &amp; Engine Room Training, Seamanship, Safety</li>
+              <li>Outcome: Eligible to join ships as GP Rating and grow your rank with experience.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <article class="course-card">
+            <h3>OCCP – Orientation Course for Catering Personnel</h3>
+            <p>
+              Specialised course for students who want to work in ship catering and hospitality departments.
+            </p>
+            <ul>
+              <li>Eligibility: As per DG Shipping requirements</li>
+              <li>Focus: Food Production, Hygiene, Safety at Sea</li>
+              <li>Outcome: Prepares you for catering roles on board Merchant Navy vessels.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <article class="course-card">
+            <h3>STCW Basic Safety Courses</h3>
+            <p>
+              Mandatory safety training for seafarers focusing on survival, fire prevention and first aid.
+            </p>
+            <ul>
+              <li>Modules: PST, FPFF, First Aid, PSSR</li>
+              <li>Meets international safety training requirements.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <article class="course-card">
+            <h3>IMU-CET Coaching</h3>
+            <p>
+              Structured coaching to help students clear IMU-CET and enter higher marine courses.
+            </p>
+            <ul>
+              <li>Focus: Maths, Physics, English &amp; Aptitude</li>
+              <li>Guided preparation from marine-experienced faculty.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO IS THIS FOR -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center mb-3">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Is JAMS Marine Academy Right for You?</h2>
+          <p class="section-subtitle">
+            Our courses are designed for students who seriously want a long-term career in Merchant Navy and are ready
+            to follow discipline and hard work.
+          </p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              10th / 12th pass students aiming for a structured career after school
+            </li>
+            <li class="list-group-item">
+              Students from Kerala, Tamil Nadu and nearby states looking for DG Shipping approved academy
+            </li>
+            <li class="list-group-item">
+              Parents searching for a disciplined campus with hostel facilities
+            </li>
+            <li class="list-group-item">
+              Students interested in travel, sea life and technical / catering jobs on ships
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY JAMS -->
+  <section id="why-jams" class="section-padding bg-light">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">What Makes JAMS Marine Different</h2>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>DG Shipping Approved Training</h3>
+            <p>Courses and infrastructure as per DG Shipping standards.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>Marine-Experienced Faculty</h3>
+            <p>Classes handled by professionals with real sea experience.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>Discipline &amp; Campus Life</h3>
+            <p>Focus on discipline, physical fitness and professional behaviour.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>Hostel &amp; Food Facilities</h3>
+            <p>Separate hostel facility with food for outstation students.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>Soft Skills &amp; Interview Practice</h3>
+            <p>Training on communication, interview skills and shipboard behaviour.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-card">
+            <h3>Guidance for Placement</h3>
+            <p>Support and guidance for interviews and placement opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ELIGIBILITY & LOCATION -->
+  <section id="eligibility" class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title">Eligibility</h2>
+          <ul class="list-group list-group-flush mb-3">
+            <li class="list-group-item">
+              Eligibility criteria differ by course and follow DG Shipping rules.
+            </li>
+            <li class="list-group-item">
+              Typically 10th / 12th pass with required subjects and percentage.
+            </li>
+            <li class="list-group-item">
+              Medical fitness as per DG Shipping medical standards.
+            </li>
+            <li class="list-group-item">
+              Age limits as per current norms.
+            </li>
+          </ul>
+          <p class="text-muted">
+            Talk to our counsellor to confirm your eligibility for each course.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="section-title">Location</h2>
+          <p>
+            Marine Campus, Arasoor Poochikadu-628 653,Near
+Thisaiyanvillai, Tuticorin Dist, Tamilnadu, India.
+          </p>
+          <p class="text-muted mb-0">
+            For exact campus address and directions, contact our admission team.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSION PROCESS -->
+  <section id="process" class="section-padding bg-light">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">How Admission Works</h2>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-3">
+          <div class="step-card">
+            <div class="step-label">Step 1</div>
+            <h3>Enquiry &amp; Counselling</h3>
+            <p>
+              Submit the enquiry form or call us. Our team will explain course options and eligibility.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="step-card">
+            <div class="step-label">Step 2</div>
+            <h3>Profile &amp; Document Check</h3>
+            <p>
+              We verify your educational and basic medical eligibility as per DG Shipping norms.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="step-card">
+            <div class="step-label">Step 3</div>
+            <h3>Admission Confirmation</h3>
+            <p>
+              Once eligible, you can confirm your seat by completing admission formalities.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="step-card">
+            <div class="step-label">Step 4</div>
+            <h3>Join the Batch</h3>
+            <p>
+              Report to campus on the joining date, complete orientation and begin your training.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="#top" class="btn btn-primary">Talk to Counsellor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faqs" class="section-padding">
+    <div class="container">
+      <div class="row justify-content-center mb-4">
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>Is JAMS Marine Academy approved by DG Shipping?</h3>
+            <p>
+              JAMS Marine Academy conducts DG Shipping approved courses as per current regulations.
+              For specific approval details of each course, please contact our office.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>What is the minimum qualification for GP Rating?</h3>
+            <p>
+              Minimum qualification follows DG Shipping norms and generally requires 10th pass with
+              specific conditions. Our team will confirm based on your marks and subjects.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>Do you provide hostel facilities?</h3>
+            <p>
+              Yes, hostel and food facilities are available for outstation students, subject to availability.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>Do you guarantee placement?</h3>
+            <p>
+              We do not promise or guarantee placement. We provide training, guidance and support for
+              interviews and placement opportunities with shipping companies.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>Are students from outside Kerala or Tamil Nadu eligible?</h3>
+            <p>
+              Yes, students from other states can also apply, provided they meet eligibility and medical standards.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="faq-item">
+            <h3>How can I know the latest fee structure?</h3>
+            <p>
+              Fees depend on the course and intake. Submit the enquiry form or call us to get the updated fee details.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLY / FINAL CTA -->
+  <section id="apply" class="apply-section">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-5">
+          <h2 class="section-title">Ready to Start Your Merchant Navy Journey?</h2>
+          <p class="mb-3">
+            Fill in your details and our counsellor will explain the right course for you,
+            eligibility, fees and upcoming batch dates.
+          </p>
+          <p class="mb-1">You can also call us at <strong>Phone : 04639 253888 </strong> during working hours.</p>
+          <p class="mb-0">
+            JAMS Marine Academy welcomes students from Kerala, Tamil Nadu and other states who are serious about
+            building a long-term career at sea.
+          </p>
+        </div>
+        <div class="col-lg-7">
+  <div class="p-3" style="background-color:#0f172a; border-radius:10px; color:#ffffff;">
+
+    <h3 class="mb-3" style="color:#ffffff;">Contact Information</h3>
+
+    <p class="mb-2"><strong>Phone:</strong> 04639 253888</p>
+    <p class="mb-2"><strong>Fax:</strong> 04639 253005</p>
+
+    <p class="mb-2"><strong>Mobile:</strong><br>
+      +91 8220201414<br>
+      +91 9442399834
+    </p>
+
+    <p class="mb-2"><strong>Email:</strong></p>
+    <p class="mb-1">info@jamsmarine.edu.in</p>
+    <p class="mb-1">jamsmarine@gmail.com</p>
+    <p class="mb-0">jamsadmission@gmail.com</p>
+
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1">
+        © 2025 JAMS Marine Academy. All Rights Reserved.
+      </p>
+      <p class="mb-0">
+        Address: Marine Campus, Arasoor Poochikadu-628 653,Near
+                 Thisaiyanvillai, Tuticorin Dist, Tamilnadu, India. |
+        <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS (replace with Saaspal's scripts if you want its effects) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
